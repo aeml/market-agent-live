@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Agent Live</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Market Agent Live</h1>
+            <p>Automated ML/RL Trading System</p>
+        </header>
+
+        <section id="video-section">
+            <div id="yt-player">
+                <!-- Iframe will be injected here -->
+                <p>Loading stream...</p>
+            </div>
+        </section>
+
+        <section id="summary" class="card">
+            <h2>Performance Summary</h2>
+            <div id="summary-content">Loading...</div>
+        </section>
+
+        <section id="history" class="card">
+            <h2>Equity History (30 Days)</h2>
+            <div id="history-chart">
+                <!-- Placeholder for chart -->
+                <p>Chart loading...</p>
+            </div>
+        </section>
+
+        <section id="trades" class="card">
+            <h2>Recent Trades</h2>
+            <div id="trades-table-container">
+                <table id="trades-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Symbol</th>
+                            <th>Side</th>
+                            <th>Price</th>
+                            <th>Qty</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Rows will be injected here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

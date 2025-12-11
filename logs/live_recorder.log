@@ -1,0 +1,552 @@
+2025-12-10 21:59:23,122 - INFO - Starting Live Data Recorder...
+2025-12-10 21:59:23,321 - INFO - HTTP Request: POST https://api.tastyworks.com/oauth/token "HTTP/1.1 400 Bad Request"
+2025-12-10 22:14:09,543 - INFO - Starting Live Data Recorder...
+2025-12-10 22:14:09,543 - INFO - Refreshing Session Token...
+2025-12-10 22:14:09,833 - INFO - Got fresh Session Token.
+2025-12-10 22:14:10,044 - ERROR - Failed to get streamer token: {"error":{"code":"token_invalid","message":"This token is invalid or has expired"}}
+2025-12-10 22:14:10,044 - ERROR - Could not create valid session. Check Refresh Token.
+2025-12-10 22:15:53,551 - INFO - Starting Live Data Recorder...
+2025-12-10 22:15:53,551 - INFO - Refreshing Session Token...
+2025-12-10 22:15:53,858 - INFO - Got fresh Session Token.
+2025-12-10 22:15:54,101 - ERROR - Failed to get streamer token: {"error":{"message":"Token has insufficient scopes for this request"}}
+2025-12-10 22:15:54,325 - ERROR - Could not create valid session. Check Refresh Token.
+2025-12-10 22:16:17,625 - INFO - Starting Live Data Recorder...
+2025-12-10 22:16:17,625 - INFO - Refreshing Session Token...
+2025-12-10 22:16:17,935 - INFO - Got fresh Session Token.
+2025-12-10 22:16:18,167 - ERROR - Failed to get streamer token: {"error":{"message":"Token has insufficient scopes for this request"}}
+2025-12-10 22:16:18,390 - ERROR - Could not create valid session. Check Refresh Token.
+2025-12-10 22:17:03,894 - INFO - Starting Live Data Recorder...
+2025-12-10 22:17:03,894 - INFO - Refreshing Session Token...
+2025-12-10 22:17:04,183 - INFO - Got fresh Session Token.
+2025-12-10 22:17:04,484 - INFO - Token verified: Read access confirmed.
+2025-12-10 22:17:04,737 - ERROR - Failed to get streamer token: 403 - {"error":{"message":"Token has insufficient scopes for this request"}}
+2025-12-10 22:17:04,737 - ERROR - Could not create valid session. Check Refresh Token.
+2025-12-10 22:19:43,840 - INFO - Starting Live Data Recorder...
+2025-12-10 22:19:43,841 - INFO - Refreshing Session Token...
+2025-12-10 22:19:44,125 - INFO - Got fresh Session Token.
+2025-12-10 22:19:44,331 - INFO - Token verified: Read access confirmed.
+2025-12-10 22:19:44,520 - WARNING - Standard streamer token failed (403), trying /api-quote-tokens...
+2025-12-10 22:19:44,727 - INFO - Successfully initialized session with Fresh Token (Alt Endpoint).
+2025-12-10 22:19:44,727 - INFO - Subscribing to: ['SPY', 'QQQ', '/BTC', '/GC']
+2025-12-10 22:20:15,836 - INFO - Starting Live Data Recorder...
+2025-12-10 22:20:15,837 - INFO - Refreshing Session Token...
+2025-12-10 22:20:16,037 - INFO - Got fresh Session Token.
+2025-12-10 22:20:16,248 - INFO - Token verified: Read access confirmed.
+2025-12-10 22:20:16,426 - WARNING - Standard streamer token failed (403), trying /api-quote-tokens...
+2025-12-10 22:20:16,633 - INFO - Successfully initialized session with Fresh Token (Alt Endpoint).
+2025-12-10 22:20:16,634 - INFO - Subscribing to: ['SPY', 'QQQ', '/BTC', '/GC']
+2025-12-10 22:20:16,966 - DEBUG - received: {'type': 'SETUP', 'channel': 0, 'keepaliveTimeout': 60, 'acceptKeepaliveTimeout': 60, 'version': '1.0-1.2.3-20240912-171526'}
+2025-12-10 22:20:16,967 - DEBUG - received: {'type': 'AUTH_STATE', 'channel': 0, 'state': 'UNAUTHORIZED'}
+2025-12-10 22:20:17,006 - DEBUG - received: {'type': 'AUTH_STATE', 'channel': 0, 'state': 'AUTHORIZED', 'userId': '23211629-bf1f-4cf9-9761-33c6c93d0df4'}
+2025-12-10 22:20:17,006 - DEBUG - Websocket connection established.
+2025-12-10 22:20:17,006 - DEBUG - sending keepalive message: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:20:17,038 - DEBUG - sending subscription: {'type': 'CHANNEL_REQUEST', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO'}}
+2025-12-10 22:20:17,078 - DEBUG - received: {'type': 'CHANNEL_OPENED', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:20:17,079 - DEBUG - Channel opened: {'type': 'CHANNEL_OPENED', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:20:17,143 - DEBUG - setting up feed: {'type': 'FEED_SETUP', 'channel': 7, 'acceptAggregationPeriod': 0.1, 'acceptDataFormat': 'COMPACT', 'acceptEventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:20:17,144 - DEBUG - sending subscription: {'type': 'FEED_SUBSCRIPTION', 'channel': 7, 'add': [{'symbol': 'SPY', 'type': 'Quote'}, {'symbol': 'QQQ', 'type': 'Quote'}, {'symbol': '/BTC', 'type': 'Quote'}, {'symbol': '/GC', 'type': 'Quote'}]}
+2025-12-10 22:20:17,144 - DEBUG - sending subscription: {'type': 'CHANNEL_REQUEST', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO'}}
+2025-12-10 22:20:17,183 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:20:17,183 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:20:17,192 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:20:17,193 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:20:17,193 - DEBUG - received: {'type': 'CHANNEL_OPENED', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:20:17,193 - DEBUG - Channel opened: {'type': 'CHANNEL_OPENED', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:20:17,193 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.65, 681.68, 2.0, 1000.0, 'QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.21, 619.3, 100.0, 200.0]]}
+2025-12-10 22:20:17,193 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.65, 681.68, 2.0, 1000.0, 'QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.21, 619.3, 100.0, 200.0]]
+2025-12-10 22:20:17,246 - DEBUG - setting up feed: {'type': 'FEED_SETUP', 'channel': 15, 'acceptAggregationPeriod': 0.1, 'acceptDataFormat': 'COMPACT', 'acceptEventFields': {'Trade': ['eventSymbol', 'eventTime', 'time', 'timeNanoPart', 'sequence', 'exchangeCode', 'dayId', 'tickDirection', 'extendedTradingHours', 'price', 'change', 'size', 'dayVolume', 'dayTurnover']}}
+2025-12-10 22:20:17,247 - DEBUG - sending subscription: {'type': 'FEED_SUBSCRIPTION', 'channel': 15, 'add': [{'symbol': 'SPY', 'type': 'Trade'}, {'symbol': 'QQQ', 'type': 'Trade'}, {'symbol': '/BTC', 'type': 'Trade'}, {'symbol': '/GC', 'type': 'Trade'}]}
+2025-12-10 22:20:17,247 - INFO - Subscribed! Listening for data...
+2025-12-10 22:20:17,247 - ERROR - Stream error: DXLinkStreamer.listen() takes 2 positional arguments but 3 were given
+2025-12-10 22:20:17,247 - DEBUG - Websocket interrupted, cancelling main loop.
+2025-12-10 22:20:17,248 - DEBUG - Websocket interrupted, cancelling heartbeat.
+2025-12-10 22:23:05,535 - INFO - Starting Live Data Recorder...
+2025-12-10 22:23:05,535 - INFO - Refreshing Session Token...
+2025-12-10 22:23:05,833 - INFO - Got fresh Session Token.
+2025-12-10 22:23:06,151 - INFO - Token verified: Read access confirmed.
+2025-12-10 22:23:06,399 - WARNING - Standard streamer token failed (403), trying /api-quote-tokens...
+2025-12-10 22:23:06,679 - INFO - Successfully initialized session with Fresh Token (Alt Endpoint).
+2025-12-10 22:23:06,679 - INFO - Subscribing to: ['SPY', 'QQQ', '/BTC', '/GC']
+2025-12-10 22:23:06,908 - DEBUG - received: {'type': 'SETUP', 'channel': 0, 'keepaliveTimeout': 60, 'acceptKeepaliveTimeout': 60, 'version': '1.0-1.2.3-20240912-171526'}
+2025-12-10 22:23:06,909 - DEBUG - received: {'type': 'AUTH_STATE', 'channel': 0, 'state': 'UNAUTHORIZED'}
+2025-12-10 22:23:06,948 - DEBUG - received: {'type': 'AUTH_STATE', 'channel': 0, 'state': 'AUTHORIZED', 'userId': '5ad15f30-37a5-41cb-b330-3f711f7000f8'}
+2025-12-10 22:23:06,948 - DEBUG - Websocket connection established.
+2025-12-10 22:23:06,948 - DEBUG - sending keepalive message: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:23:06,980 - DEBUG - sending subscription: {'type': 'CHANNEL_REQUEST', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO'}}
+2025-12-10 22:23:07,021 - DEBUG - received: {'type': 'CHANNEL_OPENED', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:23:07,022 - DEBUG - Channel opened: {'type': 'CHANNEL_OPENED', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:23:07,084 - DEBUG - setting up feed: {'type': 'FEED_SETUP', 'channel': 7, 'acceptAggregationPeriod': 0.1, 'acceptDataFormat': 'COMPACT', 'acceptEventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:23:07,085 - DEBUG - sending subscription: {'type': 'FEED_SUBSCRIPTION', 'channel': 7, 'add': [{'symbol': 'SPY', 'type': 'Quote'}, {'symbol': 'QQQ', 'type': 'Quote'}, {'symbol': '/BTC', 'type': 'Quote'}, {'symbol': '/GC', 'type': 'Quote'}]}
+2025-12-10 22:23:07,085 - DEBUG - sending subscription: {'type': 'CHANNEL_REQUEST', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO'}}
+2025-12-10 22:23:07,126 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:23:07,126 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:23:07,127 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:23:07,127 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:23:07,127 - DEBUG - received: {'type': 'CHANNEL_OPENED', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:23:07,127 - DEBUG - Channel opened: {'type': 'CHANNEL_OPENED', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:23:07,127 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.53, 681.65, 1000.0, 200.0, 'QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.23, 619.32, 900.0, 311.0]]}
+2025-12-10 22:23:07,127 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.53, 681.65, 1000.0, 200.0, 'QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.23, 619.32, 900.0, 311.0]]
+2025-12-10 22:23:07,187 - DEBUG - setting up feed: {'type': 'FEED_SETUP', 'channel': 15, 'acceptAggregationPeriod': 0.1, 'acceptDataFormat': 'COMPACT', 'acceptEventFields': {'Trade': ['eventSymbol', 'eventTime', 'time', 'timeNanoPart', 'sequence', 'exchangeCode', 'dayId', 'tickDirection', 'extendedTradingHours', 'price', 'change', 'size', 'dayVolume', 'dayTurnover']}}
+2025-12-10 22:23:07,187 - DEBUG - sending subscription: {'type': 'FEED_SUBSCRIPTION', 'channel': 15, 'add': [{'symbol': 'SPY', 'type': 'Trade'}, {'symbol': 'QQQ', 'type': 'Trade'}, {'symbol': '/BTC', 'type': 'Trade'}, {'symbol': '/GC', 'type': 'Trade'}]}
+2025-12-10 22:23:07,187 - INFO - Subscribed! Listening for data...
+2025-12-10 22:23:07,187 - ERROR - Stream error: 'Quote' object has no attribute 'eventSymbol'
+2025-12-10 22:23:07,187 - DEBUG - Websocket interrupted, cancelling main loop.
+2025-12-10 22:23:07,187 - DEBUG - Websocket interrupted, cancelling heartbeat.
+2025-12-10 22:24:31,324 - INFO - Starting Live Data Recorder...
+2025-12-10 22:24:31,324 - INFO - Refreshing Session Token...
+2025-12-10 22:24:31,610 - INFO - Got fresh Session Token.
+2025-12-10 22:24:31,897 - INFO - Token verified: Read access confirmed.
+2025-12-10 22:24:32,137 - WARNING - Standard streamer token failed (403), trying /api-quote-tokens...
+2025-12-10 22:24:32,409 - INFO - Successfully initialized session with Fresh Token (Alt Endpoint).
+2025-12-10 22:24:32,409 - INFO - Subscribing to: ['SPY', 'QQQ', '/BTC', '/GC']
+2025-12-10 22:24:32,627 - DEBUG - received: {'type': 'SETUP', 'channel': 0, 'keepaliveTimeout': 60, 'acceptKeepaliveTimeout': 60, 'version': '1.0-1.2.3-20240912-171526'}
+2025-12-10 22:24:32,627 - DEBUG - received: {'type': 'AUTH_STATE', 'channel': 0, 'state': 'UNAUTHORIZED'}
+2025-12-10 22:24:32,667 - DEBUG - received: {'type': 'AUTH_STATE', 'channel': 0, 'state': 'AUTHORIZED', 'userId': '28f4ef6b-adde-44ca-bf14-1f964b635f7a'}
+2025-12-10 22:24:32,668 - DEBUG - Websocket connection established.
+2025-12-10 22:24:32,668 - DEBUG - sending keepalive message: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:24:32,713 - DEBUG - sending subscription: {'type': 'CHANNEL_REQUEST', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO'}}
+2025-12-10 22:24:32,752 - DEBUG - received: {'type': 'CHANNEL_OPENED', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:24:32,752 - DEBUG - Channel opened: {'type': 'CHANNEL_OPENED', 'channel': 7, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:24:32,817 - DEBUG - setting up feed: {'type': 'FEED_SETUP', 'channel': 7, 'acceptAggregationPeriod': 0.1, 'acceptDataFormat': 'COMPACT', 'acceptEventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:24:32,818 - DEBUG - sending subscription: {'type': 'FEED_SUBSCRIPTION', 'channel': 7, 'add': [{'symbol': 'SPY', 'type': 'Quote'}, {'symbol': 'QQQ', 'type': 'Quote'}, {'symbol': '/BTC', 'type': 'Quote'}, {'symbol': '/GC', 'type': 'Quote'}]}
+2025-12-10 22:24:32,818 - DEBUG - sending subscription: {'type': 'CHANNEL_REQUEST', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO'}}
+2025-12-10 22:24:32,860 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:24:32,860 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:24:32,861 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:24:32,861 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 7, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Quote': ['eventSymbol', 'eventTime', 'sequence', 'timeNanoPart', 'bidTime', 'bidExchangeCode', 'askTime', 'askExchangeCode', 'bidPrice', 'askPrice', 'bidSize', 'askSize']}}
+2025-12-10 22:24:32,861 - DEBUG - received: {'type': 'CHANNEL_OPENED', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:24:32,861 - DEBUG - Channel opened: {'type': 'CHANNEL_OPENED', 'channel': 15, 'service': 'FEED', 'parameters': {'contract': 'AUTO', 'subFormat': 'LIST'}}
+2025-12-10 22:24:32,861 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.83, 681.96, 10.0, 1000.0, 'QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 900.0, 100.0]]}
+2025-12-10 22:24:32,861 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.83, 681.96, 10.0, 1000.0, 'QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 900.0, 100.0]]
+2025-12-10 22:24:32,920 - DEBUG - setting up feed: {'type': 'FEED_SETUP', 'channel': 15, 'acceptAggregationPeriod': 0.1, 'acceptDataFormat': 'COMPACT', 'acceptEventFields': {'Trade': ['eventSymbol', 'eventTime', 'time', 'timeNanoPart', 'sequence', 'exchangeCode', 'dayId', 'tickDirection', 'extendedTradingHours', 'price', 'change', 'size', 'dayVolume', 'dayTurnover']}}
+2025-12-10 22:24:32,920 - DEBUG - sending subscription: {'type': 'FEED_SUBSCRIPTION', 'channel': 15, 'add': [{'symbol': 'SPY', 'type': 'Trade'}, {'symbol': 'QQQ', 'type': 'Trade'}, {'symbol': '/BTC', 'type': 'Trade'}, {'symbol': '/GC', 'type': 'Trade'}]}
+2025-12-10 22:24:32,920 - INFO - Subscribed! Listening for data...
+2025-12-10 22:24:32,959 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.83, 681.95, 41.0, 1010.0]]}
+2025-12-10 22:24:32,959 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.83, 681.95, 41.0, 1010.0]]
+2025-12-10 22:24:32,959 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 15, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:24:32,959 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 15, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1}
+2025-12-10 22:24:32,960 - DEBUG - received: {'type': 'FEED_CONFIG', 'channel': 15, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Trade': ['eventSymbol', 'eventTime', 'time', 'timeNanoPart', 'sequence', 'exchangeCode', 'dayId', 'tickDirection', 'extendedTradingHours', 'price', 'change', 'size', 'dayVolume', 'dayTurnover']}}
+2025-12-10 22:24:32,961 - DEBUG - Feed configured: {'type': 'FEED_CONFIG', 'channel': 15, 'dataFormat': 'COMPACT', 'aggregationPeriod': 0.1, 'eventFields': {'Trade': ['eventSymbol', 'eventTime', 'time', 'timeNanoPart', 'sequence', 'exchangeCode', 'dayId', 'tickDirection', 'extendedTradingHours', 'price', 'change', 'size', 'dayVolume', 'dayTurnover']}}
+2025-12-10 22:24:32,961 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 15, 'data': ['Trade', ['SPY', 0, 1765400399922, 0, 361, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13148.0, 8990694.3, 'QQQ', 0, 1765400399927, 0, 496, 'Q', 20433, 'ZERO_DOWN', True, 627.57, -0.04, 500.0, 22470.0, 13976477.8]]}
+2025-12-10 22:24:32,961 - DEBUG - received message: ['Trade', ['SPY', 0, 1765400399922, 0, 361, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13148.0, 8990694.3, 'QQQ', 0, 1765400399927, 0, 496, 'Q', 20433, 'ZERO_DOWN', True, 627.57, -0.04, 500.0, 22470.0, 13976477.8]]
+2025-12-10 22:24:33,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 900.0, 1000.0]]}
+2025-12-10 22:24:33,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 900.0, 1000.0]]
+2025-12-10 22:24:33,833 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 100.0, 200.0]]}
+2025-12-10 22:24:33,833 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 100.0, 200.0]]
+2025-12-10 22:24:33,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.83, 681.95, 10.0, 1010.0]]}
+2025-12-10 22:24:33,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.83, 681.95, 10.0, 1010.0]]
+2025-12-10 22:24:34,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 900.0, 952.0]]}
+2025-12-10 22:24:34,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 900.0, 952.0]]
+2025-12-10 22:24:34,434 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.85, 681.97, 310.0, 1000.0]]}
+2025-12-10 22:24:34,434 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.85, 681.97, 310.0, 1000.0]]
+2025-12-10 22:24:34,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 100.0]]}
+2025-12-10 22:24:34,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 100.0]]
+2025-12-10 22:24:34,933 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.85, 681.97, 1000.0, 1000.0]]}
+2025-12-10 22:24:34,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.85, 681.97, 1000.0, 1000.0]]
+2025-12-10 22:24:35,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 199.0]]}
+2025-12-10 22:24:35,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 199.0]]
+2025-12-10 22:24:35,434 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1000.0, 1334.0]]}
+2025-12-10 22:24:35,434 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1000.0, 1334.0]]
+2025-12-10 22:24:35,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 100.0, 1099.0]]}
+2025-12-10 22:24:35,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 100.0, 1099.0]]
+2025-12-10 22:24:36,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 1099.0]]}
+2025-12-10 22:24:36,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 1099.0]]
+2025-12-10 22:24:36,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.82, 1000.0, 1079.0]]}
+2025-12-10 22:24:36,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.82, 1000.0, 1079.0]]
+2025-12-10 22:24:36,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.88, 682.0, 30.0, 1000.0]]}
+2025-12-10 22:24:36,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.88, 682.0, 30.0, 1000.0]]
+2025-12-10 22:24:37,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 200.0]]}
+2025-12-10 22:24:37,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 200.0]]
+2025-12-10 22:24:37,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.81, 400.0, 1000.0]]}
+2025-12-10 22:24:37,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.81, 400.0, 1000.0]]
+2025-12-10 22:24:37,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.86, 681.99, 31.0, 1000.0]]}
+2025-12-10 22:24:37,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.86, 681.99, 31.0, 1000.0]]
+2025-12-10 22:24:38,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 200.0]]}
+2025-12-10 22:24:38,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 200.0]]
+2025-12-10 22:24:38,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.85, 681.97, 1000.0, 1000.0]]}
+2025-12-10 22:24:38,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.85, 681.97, 1000.0, 1000.0]]
+2025-12-10 22:24:38,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 900.0, 900.0]]}
+2025-12-10 22:24:38,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 900.0, 900.0]]
+2025-12-10 22:24:38,937 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]}
+2025-12-10 22:24:38,937 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]
+2025-12-10 22:24:39,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 300.0]]}
+2025-12-10 22:24:39,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 300.0]]
+2025-12-10 22:24:39,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1000.0, 300.0]]}
+2025-12-10 22:24:39,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1000.0, 300.0]]
+2025-12-10 22:24:40,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 300.0]]}
+2025-12-10 22:24:40,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 300.0]]
+2025-12-10 22:24:40,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.96, 100.0, 1000.0]]}
+2025-12-10 22:24:40,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.96, 100.0, 1000.0]]
+2025-12-10 22:24:40,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1000.0, 200.0]]}
+2025-12-10 22:24:40,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1000.0, 200.0]]
+2025-12-10 22:24:40,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]}
+2025-12-10 22:24:40,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]
+2025-12-10 22:24:41,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 100.0, 1211.0]]}
+2025-12-10 22:24:41,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 100.0, 1211.0]]
+2025-12-10 22:24:41,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 200.0, 511.0]]}
+2025-12-10 22:24:41,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 200.0, 511.0]]
+2025-12-10 22:24:42,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 1211.0]]}
+2025-12-10 22:24:42,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 1211.0]]
+2025-12-10 22:24:42,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]}
+2025-12-10 22:24:42,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]
+2025-12-10 22:24:42,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 100.0, 1262.0]]}
+2025-12-10 22:24:42,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 100.0, 1262.0]]
+2025-12-10 22:24:43,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 1262.0]]}
+2025-12-10 22:24:43,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 1262.0]]
+2025-12-10 22:24:43,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 200.0, 1000.0]]}
+2025-12-10 22:24:43,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 200.0, 1000.0]]
+2025-12-10 22:24:44,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 942.0]]}
+2025-12-10 22:24:44,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 942.0]]
+2025-12-10 22:24:44,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 100.0, 942.0]]}
+2025-12-10 22:24:44,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 100.0, 942.0]]
+2025-12-10 22:24:45,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.75, 1000.0, 1000.0]]}
+2025-12-10 22:24:45,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.75, 1000.0, 1000.0]]
+2025-12-10 22:24:45,434 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.93, 100.0, 1000.0]]}
+2025-12-10 22:24:45,434 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.93, 100.0, 1000.0]]
+2025-12-10 22:24:45,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 542.0]]}
+2025-12-10 22:24:45,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 542.0]]
+2025-12-10 22:24:45,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 500.0]]}
+2025-12-10 22:24:45,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 500.0]]
+2025-12-10 22:24:46,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 200.0]]}
+2025-12-10 22:24:46,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 200.0]]
+2025-12-10 22:24:46,434 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]}
+2025-12-10 22:24:46,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]
+2025-12-10 22:24:46,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 400.0]]}
+2025-12-10 22:24:46,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 400.0]]
+2025-12-10 22:24:47,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 500.0]]}
+2025-12-10 22:24:47,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 500.0]]
+2025-12-10 22:24:47,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 357.0]]}
+2025-12-10 22:24:47,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 357.0]]
+2025-12-10 22:24:48,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 457.0]]}
+2025-12-10 22:24:48,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 457.0]]
+2025-12-10 22:24:48,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1010.0]]}
+2025-12-10 22:24:48,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1010.0]]
+2025-12-10 22:24:48,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.71, 619.81, 1000.0, 1052.0]]}
+2025-12-10 22:24:48,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.71, 619.81, 1000.0, 1052.0]]
+2025-12-10 22:24:48,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1010.0]]}
+2025-12-10 22:24:48,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1010.0]]
+2025-12-10 22:24:49,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.71, 619.8, 900.0, 100.0]]}
+2025-12-10 22:24:49,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.71, 619.8, 900.0, 100.0]]
+2025-12-10 22:24:49,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 1000.0, 1048.0]]}
+2025-12-10 22:24:49,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 1000.0, 1048.0]]
+2025-12-10 22:24:49,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]}
+2025-12-10 22:24:49,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]
+2025-12-10 22:24:50,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 200.0, 1000.0]]}
+2025-12-10 22:24:50,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 200.0, 1000.0]]
+2025-12-10 22:24:50,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 100.0]]}
+2025-12-10 22:24:50,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 100.0]]
+2025-12-10 22:24:51,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 611.0]]}
+2025-12-10 22:24:51,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 611.0]]
+2025-12-10 22:24:51,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1299.0]]}
+2025-12-10 22:24:51,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1299.0]]
+2025-12-10 22:24:51,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 1000.0, 150.0]]}
+2025-12-10 22:24:51,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 1000.0, 150.0]]
+2025-12-10 22:24:51,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.93, 100.0, 1000.0]]}
+2025-12-10 22:24:51,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.93, 100.0, 1000.0]]
+2025-12-10 22:24:52,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.74, 1000.0, 50.0]]}
+2025-12-10 22:24:52,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.74, 1000.0, 50.0]]
+2025-12-10 22:24:52,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1000.0]]}
+2025-12-10 22:24:52,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1000.0]]
+2025-12-10 22:24:52,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 100.0]]}
+2025-12-10 22:24:52,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 100.0]]
+2025-12-10 22:24:53,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 1051.0]]}
+2025-12-10 22:24:53,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 1051.0]]
+2025-12-10 22:24:53,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 951.0]]}
+2025-12-10 22:24:53,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 951.0]]
+2025-12-10 22:24:54,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 551.0]]}
+2025-12-10 22:24:54,334 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 551.0]]
+2025-12-10 22:24:54,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 600.0]]}
+2025-12-10 22:24:54,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 600.0]]
+2025-12-10 22:24:54,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.77, 1000.0, 900.0]]}
+2025-12-10 22:24:54,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.77, 1000.0, 900.0]]
+2025-12-10 22:24:54,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1299.0]]}
+2025-12-10 22:24:54,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1299.0]]
+2025-12-10 22:24:55,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 100.0, 800.0]]}
+2025-12-10 22:24:55,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 100.0, 800.0]]
+2025-12-10 22:24:55,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 900.0, 900.0]]}
+2025-12-10 22:24:55,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 900.0, 900.0]]
+2025-12-10 22:24:56,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.77, 1000.0, 800.0]]}
+2025-12-10 22:24:56,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.77, 1000.0, 800.0]]
+2025-12-10 22:24:56,367 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 15, 'data': ['Trade', ['SPY', 0, 1765400399922, 0, 362, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13150.0, 8992058.2]]}
+2025-12-10 22:24:56,368 - DEBUG - received message: ['Trade', ['SPY', 0, 1765400399922, 0, 362, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13150.0, 8992058.2]]
+2025-12-10 22:24:56,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1297.0]]}
+2025-12-10 22:24:56,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1297.0]]
+2025-12-10 22:24:56,867 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 100.0]]}
+2025-12-10 22:24:56,868 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 100.0]]
+2025-12-10 22:24:57,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 1000.0, 1051.0]]}
+2025-12-10 22:24:57,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 1000.0, 1051.0]]
+2025-12-10 22:24:57,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1297.0]]}
+2025-12-10 22:24:57,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1297.0]]
+2025-12-10 22:24:57,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 1000.0]]}
+2025-12-10 22:24:57,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 900.0, 1000.0]]
+2025-12-10 22:24:58,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 900.0, 1111.0]]}
+2025-12-10 22:24:58,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 900.0, 1111.0]]
+2025-12-10 22:24:58,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1111.0, 100.0]]}
+2025-12-10 22:24:58,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1111.0, 100.0]]
+2025-12-10 22:24:59,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.71, 619.79, 100.0, 411.0]]}
+2025-12-10 22:24:59,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.71, 619.79, 100.0, 411.0]]
+2025-12-10 22:24:59,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 952.0]]}
+2025-12-10 22:24:59,834 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 952.0]]
+2025-12-10 22:24:59,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]}
+2025-12-10 22:24:59,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]
+2025-12-10 22:25:00,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.73, 619.82, 1000.0, 400.0]]}
+2025-12-10 22:25:00,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.73, 619.82, 1000.0, 400.0]]
+2025-12-10 22:25:01,334 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.73, 619.82, 1000.0, 100.0]]}
+2025-12-10 22:25:01,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.73, 619.82, 1000.0, 100.0]]
+2025-12-10 22:25:01,834 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.74, 619.83, 1000.0, 249.0]]}
+2025-12-10 22:25:01,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.74, 619.83, 1000.0, 249.0]]
+2025-12-10 22:25:02,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 271.0]]}
+2025-12-10 22:25:02,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 271.0]]
+2025-12-10 22:25:02,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.99, 1100.0, 10.0]]}
+2025-12-10 22:25:02,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.99, 1100.0, 10.0]]
+2025-12-10 22:25:02,628 - DEBUG - received: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:25:02,668 - DEBUG - sending keepalive message: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:25:02,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.74, 619.83, 900.0, 200.0]]}
+2025-12-10 22:25:02,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.74, 619.83, 900.0, 200.0]]
+2025-12-10 22:25:02,983 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1100.0, 1010.0]]}
+2025-12-10 22:25:02,984 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1100.0, 1010.0]]
+2025-12-10 22:25:03,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.83, 1000.0, 116.0]]}
+2025-12-10 22:25:03,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.83, 1000.0, 116.0]]
+2025-12-10 22:25:03,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1131.0, 1000.0]]}
+2025-12-10 22:25:03,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1131.0, 1000.0]]
+2025-12-10 22:25:03,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 1000.0]]}
+2025-12-10 22:25:03,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 1000.0]]
+2025-12-10 22:25:04,368 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1141.0, 1000.0]]}
+2025-12-10 22:25:04,368 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1141.0, 1000.0]]
+2025-12-10 22:25:04,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 100.0]]}
+2025-12-10 22:25:04,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 100.0]]
+2025-12-10 22:25:05,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.76, 619.85, 900.0, 400.0]]}
+2025-12-10 22:25:05,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.76, 619.85, 900.0, 400.0]]
+2025-12-10 22:25:05,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 100.0]]}
+2025-12-10 22:25:05,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 100.0]]
+2025-12-10 22:25:06,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.85, 900.0, 1052.0]]}
+2025-12-10 22:25:06,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.85, 900.0, 1052.0]]
+2025-12-10 22:25:06,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 200.0]]}
+2025-12-10 22:25:06,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 900.0, 200.0]]
+2025-12-10 22:25:07,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.82, 1000.0, 1000.0]]}
+2025-12-10 22:25:07,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.82, 1000.0, 1000.0]]
+2025-12-10 22:25:07,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]}
+2025-12-10 22:25:07,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]
+2025-12-10 22:25:07,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.74, 619.83, 1211.0, 99.0]]}
+2025-12-10 22:25:07,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.74, 619.83, 1211.0, 99.0]]
+2025-12-10 22:25:08,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.85, 1000.0, 1084.0]]}
+2025-12-10 22:25:08,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.85, 1000.0, 1084.0]]
+2025-12-10 22:25:08,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1100.0, 1010.0]]}
+2025-12-10 22:25:08,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1100.0, 1010.0]]
+2025-12-10 22:25:08,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.76, 619.85, 100.0, 1052.0]]}
+2025-12-10 22:25:08,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.76, 619.85, 100.0, 1052.0]]
+2025-12-10 22:25:09,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 1000.0, 200.0]]}
+2025-12-10 22:25:09,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 1000.0, 200.0]]
+2025-12-10 22:25:09,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1110.0, 1010.0]]}
+2025-12-10 22:25:09,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 682.0, 1110.0, 1010.0]]
+2025-12-10 22:25:09,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 1000.0, 300.0]]}
+2025-12-10 22:25:09,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.75, 619.84, 1000.0, 300.0]]
+2025-12-10 22:25:10,337 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 400.0]]}
+2025-12-10 22:25:10,337 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.72, 619.81, 1000.0, 400.0]]
+2025-12-10 22:25:10,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]}
+2025-12-10 22:25:10,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.97, 100.0, 1000.0]]
+2025-12-10 22:25:10,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 500.0, 1261.0]]}
+2025-12-10 22:25:10,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 500.0, 1261.0]]
+2025-12-10 22:25:10,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]}
+2025-12-10 22:25:10,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]
+2025-12-10 22:25:11,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 200.0, 1261.0]]}
+2025-12-10 22:25:11,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 200.0, 1261.0]]
+2025-12-10 22:25:11,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 100.0, 1011.0]]}
+2025-12-10 22:25:11,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 100.0, 1011.0]]
+2025-12-10 22:25:12,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 211.0]]}
+2025-12-10 22:25:12,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 211.0]]
+2025-12-10 22:25:12,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1000.0]]}
+2025-12-10 22:25:12,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1000.0]]
+2025-12-10 22:25:12,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 200.0]]}
+2025-12-10 22:25:12,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 200.0]]
+2025-12-10 22:25:13,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 1000.0]]}
+2025-12-10 22:25:13,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 1000.0]]
+2025-12-10 22:25:13,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 100.0, 1114.0]]}
+2025-12-10 22:25:13,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 100.0, 1114.0]]
+2025-12-10 22:25:14,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 314.0]]}
+2025-12-10 22:25:14,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.76, 1000.0, 314.0]]
+2025-12-10 22:25:14,837 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 100.0]]}
+2025-12-10 22:25:14,837 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 100.0]]
+2025-12-10 22:25:14,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 1000.0]]}
+2025-12-10 22:25:14,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 1000.0]]
+2025-12-10 22:25:15,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 900.0, 1000.0]]}
+2025-12-10 22:25:15,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 900.0, 1000.0]]
+2025-12-10 22:25:15,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 400.0]]}
+2025-12-10 22:25:15,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 400.0]]
+2025-12-10 22:25:16,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.72, 1000.0, 311.0]]}
+2025-12-10 22:25:16,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.72, 1000.0, 311.0]]
+2025-12-10 22:25:16,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 1299.0]]}
+2025-12-10 22:25:16,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 1299.0]]
+2025-12-10 22:25:16,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.61, 619.7, 1000.0, 511.0]]}
+2025-12-10 22:25:16,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.61, 619.7, 1000.0, 511.0]]
+2025-12-10 22:25:16,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.88, 100.0, 1000.0]]}
+2025-12-10 22:25:16,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.88, 100.0, 1000.0]]
+2025-12-10 22:25:17,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.61, 619.7, 100.0, 611.0]]}
+2025-12-10 22:25:17,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.61, 619.7, 100.0, 611.0]]
+2025-12-10 22:25:17,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.61, 619.7, 1000.0, 311.0]]}
+2025-12-10 22:25:17,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.61, 619.7, 1000.0, 311.0]]
+2025-12-10 22:25:18,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 411.0]]}
+2025-12-10 22:25:18,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 411.0]]
+2025-12-10 22:25:18,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.89, 100.0, 10.0]]}
+2025-12-10 22:25:18,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.89, 100.0, 10.0]]
+2025-12-10 22:25:18,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 211.0]]}
+2025-12-10 22:25:18,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 211.0]]
+2025-12-10 22:25:18,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 300.0]]}
+2025-12-10 22:25:18,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 300.0]]
+2025-12-10 22:25:19,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 100.0]]}
+2025-12-10 22:25:19,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.64, 619.73, 1000.0, 100.0]]
+2025-12-10 22:25:19,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 1000.0]]}
+2025-12-10 22:25:19,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 100.0, 1000.0]]
+2025-12-10 22:25:19,837 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.72, 1000.0, 211.0]]}
+2025-12-10 22:25:19,837 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.72, 1000.0, 211.0]]
+2025-12-10 22:25:20,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 1051.0]]}
+2025-12-10 22:25:20,837 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.76, 1000.0, 1051.0]]
+2025-12-10 22:25:20,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1309.0]]}
+2025-12-10 22:25:20,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1309.0]]
+2025-12-10 22:25:21,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.77, 1000.0, 1000.0]]}
+2025-12-10 22:25:21,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.77, 1000.0, 1000.0]]
+2025-12-10 22:25:21,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1010.0]]}
+2025-12-10 22:25:21,435 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 1010.0]]
+2025-12-10 22:25:21,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 1000.0, 397.0]]}
+2025-12-10 22:25:21,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.78, 1000.0, 397.0]]
+2025-12-10 22:25:21,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]}
+2025-12-10 22:25:21,936 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1000.0]]
+2025-12-10 22:25:22,341 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 1000.0, 200.0]]}
+2025-12-10 22:25:22,341 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.77, 1000.0, 200.0]]
+2025-12-10 22:25:22,441 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 100.0]]}
+2025-12-10 22:25:22,441 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 100.0]]
+2025-12-10 22:25:22,837 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 1000.0, 200.0]]}
+2025-12-10 22:25:22,837 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 1000.0, 200.0]]
+2025-12-10 22:25:22,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1010.0]]}
+2025-12-10 22:25:22,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.95, 100.0, 1010.0]]
+2025-12-10 22:25:23,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 900.0, 400.0]]}
+2025-12-10 22:25:23,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 900.0, 400.0]]
+2025-12-10 22:25:23,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 1000.0, 1124.0]]}
+2025-12-10 22:25:23,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.79, 1000.0, 1124.0]]
+2025-12-10 22:25:24,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 100.0]]}
+2025-12-10 22:25:24,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.78, 1000.0, 100.0]]
+2025-12-10 22:25:24,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1211.0, 224.0]]}
+2025-12-10 22:25:24,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1211.0, 224.0]]
+2025-12-10 22:25:25,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1211.0, 1024.0]]}
+2025-12-10 22:25:25,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.79, 1211.0, 1024.0]]
+2025-12-10 22:25:25,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.75, 1211.0, 25.0]]}
+2025-12-10 22:25:25,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.75, 1211.0, 25.0]]
+2025-12-10 22:25:26,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.75, 1000.0, 25.0]]}
+2025-12-10 22:25:26,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.75, 1000.0, 25.0]]
+2025-12-10 22:25:27,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.75, 300.0, 25.0]]}
+2025-12-10 22:25:27,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.75, 300.0, 25.0]]
+2025-12-10 22:25:27,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.75, 1000.0, 25.0]]}
+2025-12-10 22:25:27,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.75, 1000.0, 25.0]]
+2025-12-10 22:25:28,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.75, 900.0, 25.0]]}
+2025-12-10 22:25:28,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.75, 900.0, 25.0]]
+2025-12-10 22:25:28,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.75, 1000.0, 25.0]]}
+2025-12-10 22:25:28,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.69, 619.75, 1000.0, 25.0]]
+2025-12-10 22:25:29,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.75, 1000.0, 25.0]]}
+2025-12-10 22:25:29,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.7, 619.75, 1000.0, 25.0]]
+2025-12-10 22:25:29,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 25.0]]}
+2025-12-10 22:25:29,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 25.0]]
+2025-12-10 22:25:29,935 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 500.0]]}
+2025-12-10 22:25:29,935 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 500.0]]
+2025-12-10 22:25:30,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1046.0, 25.0]]}
+2025-12-10 22:25:30,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1046.0, 25.0]]
+2025-12-10 22:25:30,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 500.0]]}
+2025-12-10 22:25:30,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 500.0]]
+2025-12-10 22:25:31,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 400.0, 25.0]]}
+2025-12-10 22:25:31,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 400.0, 25.0]]
+2025-12-10 22:25:31,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.75, 1000.0, 1025.0]]}
+2025-12-10 22:25:31,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.75, 1000.0, 1025.0]]
+2025-12-10 22:25:32,337 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.74, 700.0, 1267.0]]}
+2025-12-10 22:25:32,338 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.74, 700.0, 1267.0]]
+2025-12-10 22:25:32,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.91, 100.0, 500.0]]}
+2025-12-10 22:25:32,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.91, 100.0, 500.0]]
+2025-12-10 22:25:32,629 - DEBUG - received: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:25:32,669 - DEBUG - sending keepalive message: {'type': 'KEEPALIVE', 'channel': 0}
+2025-12-10 22:25:32,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 900.0, 200.0]]}
+2025-12-10 22:25:32,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 900.0, 200.0]]
+2025-12-10 22:25:32,936 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 500.0]]}
+2025-12-10 22:25:32,936 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 500.0]]
+2025-12-10 22:25:32,944 - INFO - Saved 116 records for QQQ to ml/data/raw/QQQ_live_2025-12-10.csv
+2025-12-10 22:25:32,946 - INFO - Saved 55 records for SPY to ml/data/raw/SPY_live_2025-12-10.csv
+2025-12-10 22:25:33,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 1000.0, 211.0]]}
+2025-12-10 22:25:33,337 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 1000.0, 211.0]]
+2025-12-10 22:25:33,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.73, 900.0, 211.0]]}
+2025-12-10 22:25:33,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.73, 900.0, 211.0]]
+2025-12-10 22:25:34,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 800.0, 800.0]]}
+2025-12-10 22:25:34,335 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 800.0, 800.0]]
+2025-12-10 22:25:34,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 1000.0, 400.0]]}
+2025-12-10 22:25:34,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 1000.0, 400.0]]
+2025-12-10 22:25:35,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 900.0, 211.0]]}
+2025-12-10 22:25:35,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 900.0, 211.0]]
+2025-12-10 22:25:35,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 100.0, 211.0]]}
+2025-12-10 22:25:35,835 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 100.0, 211.0]]
+2025-12-10 22:25:36,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 236.0]]}
+2025-12-10 22:25:36,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 236.0]]
+2025-12-10 22:25:36,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 10.0]]}
+2025-12-10 22:25:36,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 100.0, 10.0]]
+2025-12-10 22:25:36,835 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 25.0]]}
+2025-12-10 22:25:36,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 25.0]]
+2025-12-10 22:25:37,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.75, 100.0, 1286.0]]}
+2025-12-10 22:25:37,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.75, 100.0, 1286.0]]
+2025-12-10 22:25:37,435 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 500.0]]}
+2025-12-10 22:25:37,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 100.0, 500.0]]
+2025-12-10 22:25:37,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 100.0, 800.0]]}
+2025-12-10 22:25:37,837 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 100.0, 800.0]]
+2025-12-10 22:25:38,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 100.0, 211.0]]}
+2025-12-10 22:25:38,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.73, 100.0, 211.0]]
+2025-12-10 22:25:38,937 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.91, 100.0, 500.0]]}
+2025-12-10 22:25:38,937 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.91, 100.0, 500.0]]
+2025-12-10 22:25:39,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.72, 900.0, 100.0]]}
+2025-12-10 22:25:39,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.63, 619.72, 900.0, 100.0]]
+2025-12-10 22:25:39,368 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 15, 'data': ['Trade', ['SPY', 0, 1765400399922, 0, 363, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13151.0, 8992740.07]]}
+2025-12-10 22:25:39,368 - DEBUG - received message: ['Trade', ['SPY', 0, 1765400399922, 0, 363, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13151.0, 8992740.07]]
+2025-12-10 22:25:39,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 99.0, 1000.0]]}
+2025-12-10 22:25:39,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.9, 99.0, 1000.0]]
+2025-12-10 22:25:39,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 125.0]]}
+2025-12-10 22:25:39,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 125.0]]
+2025-12-10 22:25:39,934 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 99.0, 500.0]]}
+2025-12-10 22:25:39,934 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 99.0, 500.0]]
+2025-12-10 22:25:40,335 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 294.0]]}
+2025-12-10 22:25:40,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 1000.0, 294.0]]
+2025-12-10 22:25:40,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 1000.0, 200.0]]}
+2025-12-10 22:25:40,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 1000.0, 200.0]]
+2025-12-10 22:25:41,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 900.0, 294.0]]}
+2025-12-10 22:25:41,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.75, 900.0, 294.0]]
+2025-12-10 22:25:41,839 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.74, 800.0, 800.0]]}
+2025-12-10 22:25:41,839 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.74, 800.0, 800.0]]
+2025-12-10 22:25:42,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 900.0, 47.0]]}
+2025-12-10 22:25:42,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 900.0, 47.0]]
+2025-12-10 22:25:43,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 47.0]]}
+2025-12-10 22:25:43,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 1000.0, 47.0]]
+2025-12-10 22:25:43,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 900.0, 25.0]]}
+2025-12-10 22:25:43,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.75, 900.0, 25.0]]
+2025-12-10 22:25:44,842 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 300.0, 200.0]]}
+2025-12-10 22:25:44,842 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.65, 619.74, 300.0, 200.0]]
+2025-12-10 22:25:45,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.7, 900.0, 25.0]]}
+2025-12-10 22:25:45,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.7, 900.0, 25.0]]
+2025-12-10 22:25:45,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.93, 99.0, 29.0]]}
+2025-12-10 22:25:45,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.93, 99.0, 29.0]]
+2025-12-10 22:25:45,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.7, 1000.0, 25.0]]}
+2025-12-10 22:25:45,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.7, 1000.0, 25.0]]
+2025-12-10 22:25:46,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.7, 900.0, 25.0]]}
+2025-12-10 22:25:46,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.68, 619.7, 900.0, 25.0]]
+2025-12-10 22:25:46,368 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 15, 'data': ['Trade', ['SPY', 0, 1765400399922, 0, 364, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13153.0, 8994103.81]]}
+2025-12-10 22:25:46,368 - DEBUG - received message: ['Trade', ['SPY', 0, 1765400399922, 0, 364, 'Q', 20433, 'ZERO_DOWN', True, 687.5, -0.07, 200.0, 13153.0, 8994103.81]]
+2025-12-10 22:25:46,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 97.0, 10.0]]}
+2025-12-10 22:25:46,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.94, 97.0, 10.0]]
+2025-12-10 22:25:46,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 900.0, 25.0]]}
+2025-12-10 22:25:46,836 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 900.0, 25.0]]
+2025-12-10 22:25:46,936 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 97.0, 500.0]]}
+2025-12-10 22:25:46,936 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 97.0, 500.0]]
+2025-12-10 22:25:47,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 500.0, 25.0]]}
+2025-12-10 22:25:47,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 500.0, 25.0]]
+2025-12-10 22:25:47,436 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 97.0, 529.0]]}
+2025-12-10 22:25:47,436 - DEBUG - received message: ['Quote', ['SPY', 0, 0, 0, 0, 'O', 0, 'O', 681.87, 681.92, 97.0, 529.0]]
+2025-12-10 22:25:47,836 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 1000.0, 25.0]]}
+2025-12-10 22:25:47,837 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 1000.0, 25.0]]
+2025-12-10 22:25:48,336 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 900.0, 25.0]]}
+2025-12-10 22:25:48,336 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.66, 619.7, 900.0, 25.0]]
+2025-12-10 22:25:48,837 - DEBUG - received: {'type': 'FEED_DATA', 'channel': 7, 'data': ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.7, 100.0, 25.0]]}
+2025-12-10 22:25:48,838 - DEBUG - received message: ['Quote', ['QQQ', 0, 0, 0, 0, 'O', 0, 'O', 619.67, 619.7, 100.0, 25.0]]
+2025-12-10 22:25:48,861 - DEBUG - Websocket interrupted, cancelling main loop.
+2025-12-10 22:25:48,861 - DEBUG - Websocket interrupted, cancelling heartbeat.
+2025-12-10 22:25:48,901 - INFO - Recorder stopped by user.

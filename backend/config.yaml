@@ -1,0 +1,18 @@
+broker:
+  mode: "hybrid" # "sim", "live", or "hybrid" (Live Data + Sim Execution)
+  
+  tastytrade:
+    username: "YOUR_REAL_USERNAME"
+    password: "YOUR_REAL_PASSWORD"
+    account_id: "YOUR_REAL_ACCOUNT_ID"
+    is_sandbox: false # Set to false for Live Data
+
+  sim:
+    initial_balance: 10000.0
+
+agent:
+  type: "baseline" # or "rl"
+  model_path: "../../ml/models/policy_latest.pt"
+
+logging:
+  log_dir: "../../logs"

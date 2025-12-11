@@ -1,0 +1,21 @@
+# Secrets
+.env
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# Go
+backend/bin/
+backend/runner
+
+# Logs
+logs/trades/*.json
+logs/equity_curve/*.json
+logs/metrics/*.json
+
+# OS
+.DS_Store
